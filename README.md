@@ -1,6 +1,6 @@
 # Student Complaint Portal
 
-A Django-based web application for students to submit complaints across key sections and for staff (Faculty, HOD, Admin) to review and manage them while preserving student anonymity.
+A Django-based website for students to submit complaints across key sections and for staff (Faculty, HOD, Admin) to review and manage them while preserving student anonymity.
 
 ## Features
 
