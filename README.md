@@ -95,5 +95,5 @@ A Django-based website for students to submit complaints across key sections and
 
 - File uploads in development are served via Django when DEBUG=True.
 - For production, configure proper static/media hosting and set ALLOWED_HOSTS in .env.
-- The app preserves student anonymity for staff views by only showing the student department.
+- The website preserves student anonymity for staff views by only showing the student department.
 - Credits are tracked and transactions recorded for auditability.
